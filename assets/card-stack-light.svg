@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="292" viewBox="0 0 800 292" role="img" aria-label="Stack: Python principal, TypeScript, SQL, AWS, Azure, Next.js, Postgres, Supabase, agentes de IA, MCP y RAG.">
+  <rect x="0.5" y="0.5" width="799" height="291" rx="18" fill="#F7FBFC" stroke="#D0E0E6"/>
+  <text x="32" y="40" font-family="IBM Plex Mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" letter-spacing="1.8" fill="#0E8A78">STACK</text>
+  <text x="768" y="40" font-family="IBM Plex Mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#5C7480" text-anchor="end">lo que uso para construir</text>
+
+  <text x="32" y="86" font-family="IBM Plex Mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#5C7480">Lenguajes</text>
+  <rect x="168" y="62" width="180" height="32" rx="8" fill="#E3F1F0" stroke="#D0E0E6"/>
+  <text x="180" y="83" font-family="IBM Plex Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#10232C">Python  ·  principal</text>
+  <rect x="358.0" y="62" width="99" height="32" rx="8" fill="#E3F1F0" stroke="#D0E0E6"/>
+  <text x="370.0" y="83" font-family="IBM Plex Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#10232C">TypeScript</text>
+  <rect x="467.0" y="62" width="42" height="32" rx="8" fill="#E3F1F0" stroke="#D0E0E6"/>
+  <text x="479.0" y="83" font-family="IBM Plex Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#10232C">SQL</text>
+  <text x="32" y="138" font-family="IBM Plex Mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#5C7480">Nube</text>
+  <rect x="168" y="114" width="261" height="32" rx="8" fill="#E3F1F0" stroke="#D0E0E6"/>
+  <text x="180" y="135" font-family="IBM Plex Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#10232C">AWS  ·  Lambda · Fargate · CDK</text>
+  <rect x="439.0" y="114" width="58" height="32" rx="8" fill="#E3F1F0" stroke="#D0E0E6"/>
+  <text x="451.0" y="135" font-family="IBM Plex Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#10232C">Azure</text>
+  <text x="32" y="190" font-family="IBM Plex Mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#5C7480">Producto</text>
+  <rect x="168" y="166" width="75" height="32" rx="8" fill="#E3F1F0" stroke="#D0E0E6"/>
+  <text x="180" y="187" font-family="IBM Plex Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#10232C">Next.js</text>
+  <rect x="252.7" y="166" width="83" height="32" rx="8" fill="#E3F1F0" stroke="#D0E0E6"/>
+  <text x="264.7" y="187" font-family="IBM Plex Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#10232C">Postgres</text>
+  <rect x="345.5" y="166" width="83" height="32" rx="8" fill="#E3F1F0" stroke="#D0E0E6"/>
+  <text x="357.5" y="187" font-family="IBM Plex Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#10232C">Supabase</text>
+  <text x="32" y="242" font-family="IBM Plex Mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#5C7480">IA</text>
+  <rect x="168" y="218" width="75" height="32" rx="8" fill="#E3F1F0" stroke="#D0E0E6"/>
+  <text x="180" y="239" font-family="IBM Plex Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#10232C">Agentes</text>
+  <rect x="252.7" y="218" width="42" height="32" rx="8" fill="#E3F1F0" stroke="#D0E0E6"/>
+  <text x="264.7" y="239" font-family="IBM Plex Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#10232C">MCP</text>
+  <rect x="305.0" y="218" width="42" height="32" rx="8" fill="#E3F1F0" stroke="#D0E0E6"/>
+  <text x="317.0" y="239" font-family="IBM Plex Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#10232C">RAG</text>
+</svg>

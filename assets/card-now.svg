@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="156" viewBox="0 0 800 156" role="img" aria-label="En curso: CowVision, visión por computadora para estimar la condición corporal de vacas. Life, suite personal con Pulso, Agenda y Dinero.">
+  <rect x="0.5" y="0.5" width="799" height="155" rx="18" fill="#0C1824" stroke="#1E3A4C"/>
+  <rect x="28" y="22" width="92" height="26" rx="6" fill="#3DDCBF"/>
+  <text x="74" y="40" font-family="IBM Plex Mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.2" fill="#0C1824" text-anchor="middle">EN CURSO</text>
+  <text x="132" y="40" font-family="IBM Plex Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#8AA6B5">proyectos</text>
+
+  <text x="28" y="86" font-family="IBM Plex Mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#3DDCBF">01</text>
+  <text x="64" y="86" font-family="IBM Plex Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#E7F2F6">CowVision — estima la condición corporal de vacas con visión por computadora.</text>
+
+  <text x="28" y="124" font-family="IBM Plex Mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#3DDCBF">02</text>
+  <text x="64" y="124" font-family="IBM Plex Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#E7F2F6">Life — suite personal con Pulso, Agenda y Dinero.</text>
+</svg>
