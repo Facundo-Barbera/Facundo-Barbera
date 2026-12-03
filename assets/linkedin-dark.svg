@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="110" viewBox="0 0 800 110" role="img" aria-label="LinkedIn de Facundo Barbera">
+  <rect x="0.5" y="0.5" width="799" height="109" rx="12" fill="#0E1620" stroke="#243444"/>
+  <path d="M0.5 12.5 A12 12 0 0 1 12.5 0.5 H787.5 A12 12 0 0 1 799.5 12.5 V44 H0.5 Z" fill="#0B121A"/>
+  <line x1="0" y1="44.5" x2="800" y2="44.5" stroke="#243444"/>
+  <circle cx="22" cy="22" r="5" fill="#E06C75"/>
+  <circle cx="40" cy="22" r="5" fill="#E0B15A"/>
+  <circle cx="58" cy="22" r="5" fill="#6FBF8A"/>
+  <text x="86" y="27" font-family="IBM Plex Mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#6E8494">linkedin</text>
+  <text x="778" y="27" text-anchor="end" font-family="IBM Plex Mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#6E8494">link</text>
+  <line x1="52" y1="45" x2="52" y2="110" stroke="#243444"/>
+  <text x="40" y="62" text-anchor="end" font-family="IBM Plex Mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#6E8494">1</text>
+  <text x="68" y="62" font-family="IBM Plex Mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="15" xml:space="preserve"><tspan fill="#7DDCFF">linkedin</tspan><tspan fill="#8AA0AE"> = </tspan><tspan fill="#9BE7C4">"https://www.linkedin.com/in/facundobbarbera"</tspan></text>
+</svg>
