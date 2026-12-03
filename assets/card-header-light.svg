@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="196" viewBox="0 0 800 196" role="img" aria-label="Facundo Barbera — Software Engineer y Data Scientist. Backend, nube AWS y agentes de IA. Querétaro, México.">
-  <rect x="0.5" y="0.5" width="799" height="195" rx="18" fill="#F7FBFC" stroke="#D0E0E6"/>
-  <rect x="0" y="28" width="4" height="140" rx="2" fill="#0E8A78"/>
-  <text x="36" y="46" font-family="IBM Plex Mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" letter-spacing="2.2" fill="#0E8A78">QUERÉTARO, MÉXICO</text>
-  <text x="36" y="104" font-family="IBM Plex Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="600" fill="#10232C">Facundo Barbera</text>
-  <text x="36" y="140" font-family="IBM Plex Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#5C7480">Software Engineer &amp; Data Scientist</text>
-  <text x="36" y="168" font-family="IBM Plex Mono, ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#2B5EA8">Backend   ·   Nube (AWS)   ·   Agentes de IA</text>
-
-</svg>

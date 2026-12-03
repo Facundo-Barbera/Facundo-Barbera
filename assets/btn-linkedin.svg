@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="196" height="48" viewBox="0 0 196 48" role="img" aria-label="LinkedIn de Facundo Barbera">
-  <rect x="0.5" y="0.5" width="195" height="47" rx="12" fill="#0C1824" stroke="#1E3A4C"/>
-  <rect x="16" y="14" width="20" height="20" rx="4" fill="#3DDCBF"/>
-  <text x="26" y="28.5" font-family="IBM Plex Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#0C1824" text-anchor="middle">in</text>
-  <text x="46" y="30" font-family="IBM Plex Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" fill="#E7F2F6">LinkedIn</text>
-  <path d="M164 28 L174 18 M166 18 H174 V26" stroke="#6EA8FF" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
